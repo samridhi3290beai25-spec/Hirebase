@@ -1,0 +1,103 @@
+/* Extra styles that only exist in the React version (image slider, small fixes) */
+
+/* ---------- Image slider ---------- */
+.slider {
+  max-width: 900px;
+  margin: 0 auto 48px;
+  padding: 0 20px;
+}
+.slider-main {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  box-shadow: var(--shadow-lg);
+}
+.slider-figure {
+  flex: 1;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+}
+.slider-img {
+  width: 100%;
+  max-height: 320px;
+  object-fit: contain;
+  border-radius: var(--radius-md);
+}
+.slider-figure h3 {
+  font-family: var(--font-heading);
+  font-size: 20px;
+  margin: 0;
+}
+.slider-figure p {
+  color: var(--color-text-muted);
+  font-size: 14px;
+  margin: 4px 0 0;
+}
+.slider-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border);
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-size: 22px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.slider-btn:hover {
+  background: var(--color-accent);
+  color: #fff;
+}
+.slider-thumbs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 14px;
+}
+.slider-thumb {
+  width: 56px;
+  height: 56px;
+  padding: 4px;
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-card);
+  cursor: pointer;
+  opacity: 0.6;
+}
+.slider-thumb.active {
+  border-color: var(--color-accent);
+  opacity: 1;
+}
+.slider-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+/* NavLink / Link versions of buttons and the logout button */
+a.btn-details {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+@media (max-width: 600px) {
+  .slider-main { padding: 12px; gap: 6px; }
+  .slider-btn { width: 32px; height: 32px; font-size: 18px; }
+}
